@@ -1,3 +1,5 @@
+## Week 2 (6 July 2026 – 10 July 2026)
+ ### Day 6 : Monday, 6 July 2026
 Feature Engineering : Feature Engineering is the process of creating, modifying, or selecting features (columns) in a dataset to improve the performance of a machine learning model.
                       Simply, it means making the data more useful for prediction.
 Feature Engineering is important for : 1. Improves model accuracy.
@@ -9,6 +11,8 @@ Common Feature Engineering Techniques :
 2. Encoding Categorical Data : Convert text into numbers.
 3. Feature Scaling : Bring numerical values to a similar range.
 4. Feature Selection : Select only the important columns.
+
+ ### Day 7 : Tuesday, 7 July 2026
 PCA(Principal Component Analysis) : PCA is a dimensionality reduction technique that converts many related features into a smaller number of new features called Principal Components,
                                     while keeping most of the important information.
 PCA is used for : 1. Reduce dimensions
@@ -16,6 +20,7 @@ PCA is used for : 1. Reduce dimensions
                   3. Speed up training
                   4. Improve visualization
                   5. Reduce noise
+### Day 8 : Wednesday, 8 July 2026
 Handling Imbalanced Data : Imbalanced data means one class has many more records than another class.
 Techniques : 
 1. Oversampling : Increase minority class samples.
@@ -24,6 +29,8 @@ Techniques :
 4. ADASYN (Adaptive Synthetic Sampling) : An improved version of SMOTE.
                                           Creates more synthetic samples for difficult-to-learn minority instances.
 5. Tomek Links : Removes overlapping samples between classes to make the class boundary clearer.
+
+### Day 9 : Thursday, 9 July 2026
 Pattern Detection : Pattern Detection means finding useful trends or relationships in the data.
 Anomaly Identification : Anomaly Identification means detecting unusual or abnormal data points that are very different from the rest.
                          These unusual points are called anomalies or outliers.
@@ -33,6 +40,8 @@ Uses : 1. Identify data entry errors.
        4. Build better ML models.
 Methods to Detect : 1. Detect Using Box Plot
                     2. Detect Using IQR (Interquartile Range)
+
+### Day 10 : Friday, 10 July 2026
 Auto-EDA Tools : Auto-EDA (Automatic Exploratory Data Analysis) tools automatically analyze a dataset and generate a detailed report
                  with statistics and visualizations.
 Uses : 1. Saves time.
