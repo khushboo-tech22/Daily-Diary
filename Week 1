@@ -1,3 +1,5 @@
+## Week 1 (29 June 2026 – 3 July 2026)
+ ### Day 1 :  Monday, 29 June 2026
 Data Types : Data types define the kind of data that can be stored in a variable. Common Python data types include:
             1 int – Integer numbers (e.g., 10)
             2 float – Decimal numbers (e.g., 3.14)
@@ -8,6 +10,8 @@ Data Structures : Data structures are used to organize and store data efficientl
                  2 Tuple - Ordered and immutable collection.
                  3 Dictionary - Stores data as key-value pairs.
                  4 Set - Unordered collection of unique elements.
+
+### Day 2 : Tuesday, 30 June 2026
 Data Pipeline : A data pipeline is a sequence of steps used to collect, clean, transform, and store data so it can be analyzed or used in machine learning. The basic stages are:
                7 Stages of a Data Pipeline
                1 Data Collection - Gather data from sources such as databases, CSV files, APIs, sensors, or websites.
@@ -18,7 +22,7 @@ Data Pipeline : A data pipeline is a sequence of steps used to collect, clean, t
                6 Data Storage - Save the processed data in a database, data warehouse, or cloud storage for future use.
                7 Data Analysis / Visualization / Model Building - Use the processed data to create reports, dashboards, or train machine learning models to gain insights and make predictions.
 
-
+### Day 3 : Wednesday, 1 July 2026
 Data Cleaning : Data Cleaning is the process of identifying and correcting errors, missing values, duplicate records, and inconsistent data to improve 
                 the quality of a dataset before analysis or machine learning.
 Steps in Data Cleaning :
@@ -44,6 +48,7 @@ Outliers : Outliers are values that are significantly higher or lower than most 
 
 Here, 350000 is an outlier because it is much larger than the other salary values.
 
+### Day 4 : Thursday, 2 July 2026
 EDA : Exploratory Data Analysis (EDA) is the process of examining and understanding a dataset before building a machine learning model. It helps 
       identify patterns, errors, and relationships in the data.
 1. Understand the Dataset : Check the number of rows and columns,
@@ -73,6 +78,8 @@ EDA : Exploratory Data Analysis (EDA) is the process of examining and understand
                         Box Plot – Detects outliers.
                         Scatter Plot – Shows the relationship between two numerical variables.
                         Pie Chart – Shows proportions.
+
+### Day 5 : Friday, 3 July 2026
 Data Visualization : Data Visualization is the process of representing data in the form of graphs and charts.It helps us understand
                      patterns, trends, relationships, and outliers in a dataset more easily.
 Matplotlib : Matplotlib is a basic Python library used for creating static graphs and charts. It provides full control 
